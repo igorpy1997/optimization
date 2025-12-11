@@ -280,7 +280,7 @@ def main():
     print("=" * 70)
 
     # Create output directory
-    output_dir = 'network_architecture'
+    output_dir = '../../../network_architecture'
     os.makedirs(output_dir, exist_ok=True)
 
     # Train network
